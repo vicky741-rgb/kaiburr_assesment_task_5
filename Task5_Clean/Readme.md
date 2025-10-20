@@ -261,8 +261,8 @@ joblib==1.3.1
 
 ## 👤 Author
 
-**Your Name**  
-Date: October 18, 2025  
+[Vishnu Sai redddy Mooli]  
+Date: October 20, 2025  
 Task: Kaiburr Assessment 2025 - Task 5
 
 ---
@@ -277,4 +277,5 @@ This project is submitted as part of the Kaiburr Assessment 2025.
 
 - Dataset: U.S. Consumer Financial Protection Bureau (CFPB)
 - Libraries: scikit-learn, NLTK, pandas
+
 - Assessment: Kaiburr LLC
